@@ -1,0 +1,12 @@
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\bin\LibraryService.dll.config
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\bin\LibraryService.dll
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\bin\LibraryService.pdb
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\bin\EntityFramework.dll
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\bin\EntityFramework.SqlServer.dll
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\bin\EntityFramework.xml
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\bin\EntityFramework.SqlServer.xml
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\obj\Debug\LibraryService.csproj.AssemblyReference.cache
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\obj\Debug\LibraryService.csproj.CoreCompileInputs.cache
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\obj\Debug\LibraryS.760E0A01.Up2Date
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\obj\Debug\LibraryService.dll
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryService\obj\Debug\LibraryService.pdb

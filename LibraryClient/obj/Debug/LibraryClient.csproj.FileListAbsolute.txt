@@ -1,0 +1,13 @@
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\bin\Debug\LibraryClient.exe.config
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\bin\Debug\LibraryClient.exe
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\bin\Debug\LibraryClient.pdb
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\obj\Debug\LibraryClient.csproj.AssemblyReference.cache
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\obj\Debug\LibraryClient.Properties.Resources.resources
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\obj\Debug\LibraryClient.csproj.GenerateResource.cache
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\obj\Debug\LibraryClient.csproj.CoreCompileInputs.cache
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\obj\Debug\LibraryClient.exe
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\obj\Debug\LibraryClient.pdb
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\obj\Debug\LibraryClient.Form1.resources
+C:\Users\Dato\Desktop\WCF, WEB API\davit_kurcadze_shualeduri\LibraryClient\obj\Debug\LibraryC.BE9E62A8.Up2Date

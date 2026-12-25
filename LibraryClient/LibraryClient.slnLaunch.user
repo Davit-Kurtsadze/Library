@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "LibraryClient.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\LibraryService\\LibraryService.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
